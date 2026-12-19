@@ -265,3 +265,12 @@ DSH 独立管理自己的会话与附件。
 反馈问题。提交时请附上版本、复现步骤和脱敏日志。
 
 <!-- 325328799 -->
+
+
+## 🙏 Acknowledgements
+Thanks to these awesome open-source projects:
+- https://github.com/xxx/xxx
+- https://github.com/xxx/xxx
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
